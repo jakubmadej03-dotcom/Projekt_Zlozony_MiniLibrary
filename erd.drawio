@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="minilibrary-erd" name="ERD">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="MiniLibrary – diagram ERD" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172B40;fontSize=28;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="24" width="880" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Sprint 0  |  Model logiczny danych" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172B40;fontSize=14;fontColor=#50647A;" vertex="1" parent="1">
+          <mxGeometry x="40" y="68" width="880" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="user" value="User" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;fillColor=#234661;swimlaneFillColor=#FFFFFF;strokeColor=#234661;strokeWidth=1.5;fontColor=#FFFFFF;fontStyle=1;fontSize=17;fontFamily=Arial;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="118" width="340" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="user-id" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;id&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="user">
+          <mxGeometry x="1" y="38" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="user-username" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;UQ&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;username&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;VARCHAR(150)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="user">
+          <mxGeometry x="1" y="66" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="user-password_hash" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;password_hash&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;VARCHAR(128)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="user">
+          <mxGeometry x="1" y="94" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="user-email" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;email&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;VARCHAR(254)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="user">
+          <mxGeometry x="1" y="122" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="user-role" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;role&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;VARCHAR(20)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="user">
+          <mxGeometry x="1" y="150" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="book" value="Book" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;fillColor=#234661;swimlaneFillColor=#FFFFFF;strokeColor=#234661;strokeWidth=1.5;fontColor=#FFFFFF;fontStyle=1;fontSize=17;fontFamily=Arial;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="118" width="340" height="206" as="geometry" />
+        </mxCell>
+        <mxCell id="book-id" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;id&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="book">
+          <mxGeometry x="1" y="38" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="book-title" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;title&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;VARCHAR(255)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="book">
+          <mxGeometry x="1" y="66" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="book-author" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;author&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;VARCHAR(255)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="book">
+          <mxGeometry x="1" y="94" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="book-isbn" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;isbn&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;VARCHAR(13)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="book">
+          <mxGeometry x="1" y="122" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="book-category" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;category&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;VARCHAR(100)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="book">
+          <mxGeometry x="1" y="150" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="book-description" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;description&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;TEXT&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="book">
+          <mxGeometry x="1" y="178" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="loan" value="Loan" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;fillColor=#234661;swimlaneFillColor=#FFFFFF;strokeColor=#234661;strokeWidth=1.5;fontColor=#FFFFFF;fontStyle=1;fontSize=17;fontFamily=Arial;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="310" y="422" width="340" height="234" as="geometry" />
+        </mxCell>
+        <mxCell id="loan-id" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;id&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="loan">
+          <mxGeometry x="1" y="38" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="loan-user_id" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;user_id&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="loan">
+          <mxGeometry x="1" y="66" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="loan-book_id" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;book_id&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;INTEGER&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="loan">
+          <mxGeometry x="1" y="94" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="loan-loan_date" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;loan_date&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;DATE (NULL)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="loan">
+          <mxGeometry x="1" y="122" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="loan-due_date" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;due_date&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;DATE (NULL)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="loan">
+          <mxGeometry x="1" y="150" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="loan-return_date" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;return_date&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;DATE (NULL)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="loan">
+          <mxGeometry x="1" y="178" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="loan-status" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-family:Arial;font-size:12px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;width:32px;color:#234661&quot;&gt;&lt;b&gt;&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;width:135px&quot;&gt;&lt;b&gt;status&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;color:#50647A&quot;&gt;VARCHAR(20)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=#F1F5F9;align=left;verticalAlign=middle;fontColor=#172B40;fontSize=12;fontFamily=Arial;spacingLeft=7;" vertex="1" parent="loan">
+          <mxGeometry x="1" y="206" width="338" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#50647A;strokeWidth=1.6;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.22;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="user" target="loan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-book" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#50647A;strokeWidth=1.6;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.78;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="book" target="loan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-one" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172B40;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="183" y="311" width="44" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="u-many" value="0..N" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172B40;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="340" y="396" width="44" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="b-one" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172B40;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="756" y="338" width="44" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="b-many" value="0..N" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172B40;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="592" y="396" width="44" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="PK – klucz główny   |   FK – klucz obcy   |   UQ – unikalność   |   NULL – brak wartości dozwolony" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172B40;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="688" width="880" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Book = jeden fizyczny egzemplarz. Maksymalnie jeden rekord Loan o statusie ACTIVE na egzemplarz." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#172B40;fontSize=13;fontColor=#50647A;" vertex="1" parent="1">
+          <mxGeometry x="40" y="721" width="880" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
